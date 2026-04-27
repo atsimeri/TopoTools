@@ -1,0 +1,19 @@
+{
+  "latest_version": "0.0.1-test",
+  "released_iso": "2026-04-27",
+  "release_notes_short": "Auto-updater pilot smoke test.",
+  "release_notes_url": "https://github.com/atsimeri/TopoTools/releases/tag/v0.0.1-test",
+  "force_update": false,
+  "downloads": {
+    "windows-x64": {
+      "url": "https://github.com/atsimeri/TopoTools/releases/download/v0.0.1-test/dummy.exe",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size_mb": 1
+    },
+    "windows-arm64": {
+      "url": "https://github.com/atsimeri/TopoTools/releases/download/v0.0.1-test/dummy.exe",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size_mb": 1
+    }
+  }
+}
